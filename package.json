@@ -1,0 +1,22 @@
+{
+  "name": "example8",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "build": "rimraf dist && mkdir dist && cp index.js dist/ && cpr data dist/data -o"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "cpr": "^3.0.1",
+    "rimraf": "^6.0.1"
+  }
+}
